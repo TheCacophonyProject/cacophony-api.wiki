@@ -1,6 +1,6 @@
 ## Removing track positions from additionalMetadata
 
-This removes the `positions` fields from the `tracks` array in the JSONB `additionalMetadata` column.
+This removes the `positions` field from each element in the `tracks` array of the JSONB `additionalMetadata` column.
 
 ```sql
 update "Recordings"
